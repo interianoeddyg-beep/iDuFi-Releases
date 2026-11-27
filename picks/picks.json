@@ -1,0 +1,321 @@
+{
+  "edition": 1,
+  "generated": "2026-11-27",
+  "picks": [
+    {
+      "title": "The Odyssey",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.0,
+      "why": "The myth epic everyone's talking about"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.5,
+      "why": "Spidey's biggest swing since No Way Home"
+    },
+    {
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.6,
+      "why": "The Martian's author, one beloved alien"
+    },
+    {
+      "title": "Obsession",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.2,
+      "why": "The thriller twist nobody saw coming"
+    },
+    {
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.9,
+      "why": "Gritty war epic audiences keep finding"
+    },
+    {
+      "title": "Resident Evil",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.5,
+      "why": "The franchise reboot fans actually wanted"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.8,
+      "why": "Haymitch's games — the prequel that hits"
+    },
+    {
+      "title": "Toy Story 5",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.2,
+      "why": "Woody and Buzz ride again, bring tissues"
+    },
+    {
+      "title": "Michael",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.6,
+      "why": "The King of Pop biopic breaking records"
+    },
+    {
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.2,
+      "why": "Mario goes cosmic — pure family chaos"
+    },
+    {
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "type": "movie",
+      "rating": 7.6,
+      "why": "Pandora burns in Cameron's new spectacle"
+    },
+    {
+      "title": "Sinners",
+      "year": 2025,
+      "type": "movie",
+      "rating": 7.5,
+      "why": "Ryan Coogler's vampire hit of the year"
+    },
+    {
+      "title": "F1",
+      "year": 2025,
+      "type": "movie",
+      "rating": 7.8,
+      "why": "Brad Pitt at 200mph — pure adrenaline"
+    },
+    {
+      "title": "KPop Demon Hunters",
+      "year": 2025,
+      "type": "movie",
+      "rating": 8.0,
+      "why": "The animated hit nobody can stop singing"
+    },
+    {
+      "title": "Zootopia 2",
+      "year": 2025,
+      "type": "movie",
+      "rating": 7.7,
+      "why": "Nick and Judy return, worth the wait"
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "year": 2025,
+      "type": "movie",
+      "rating": 8.8,
+      "why": "Anime's biggest movie event of the year"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "type": "movie",
+      "rating": 8.1,
+      "why": "The sci-fi masterpiece of the decade"
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "year": 2024,
+      "type": "movie",
+      "rating": 7.6,
+      "why": "The MCU's foul-mouthed billion-dollar hit"
+    },
+    {
+      "title": "Colony",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.2,
+      "why": "Alien invasion thriller, seriously tense"
+    },
+    {
+      "title": "Insidious: Out of the Further",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.6,
+      "why": "The horror sequel that delivers the scares"
+    },
+    {
+      "title": "Shelter",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.7,
+      "why": "Lean, mean survival thriller, no filler"
+    },
+    {
+      "title": "Hoppers",
+      "year": 2026,
+      "type": "movie",
+      "rating": 8.1,
+      "why": "Pixar's sweetest adventure in years"
+    },
+    {
+      "title": "Disclosure Day",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.4,
+      "why": "Spielberg returns to UFO territory"
+    },
+    {
+      "title": "Avatar Aang: The Last Airbender",
+      "year": 2026,
+      "type": "movie",
+      "rating": 9.0,
+      "why": "Aang's story, finally done right"
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "type": "movie",
+      "rating": 7.6,
+      "why": "Godzilla goes darker — and better"
+    },
+    {
+      "title": "MobLand",
+      "year": 2025,
+      "type": "series",
+      "rating": 8.7,
+      "why": "Tom Hardy crime saga, TV's top obsession"
+    },
+    {
+      "title": "Tulsa King",
+      "year": 2022,
+      "type": "series",
+      "rating": 8.3,
+      "why": "Stallone's mob empire keeps growing"
+    },
+    {
+      "title": "The Pitt",
+      "year": 2025,
+      "type": "series",
+      "rating": 8.7,
+      "why": "The ER drama critics call a masterpiece"
+    },
+    {
+      "title": "Dexter: Resurrection",
+      "year": 2025,
+      "type": "series",
+      "rating": 8.5,
+      "why": "Dexter's back — better than the finale"
+    },
+    {
+      "title": "Fallout",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.1,
+      "why": "The wasteland everyone keeps quoting"
+    },
+    {
+      "title": "Shōgun",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.4,
+      "why": "The Emmy-sweeping samurai epic"
+    },
+    {
+      "title": "IT: Welcome to Derry",
+      "year": 2025,
+      "type": "series",
+      "rating": 8.3,
+      "why": "Pennywise returns, scarier than ever"
+    },
+    {
+      "title": "Landman",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.2,
+      "why": "Taylor Sheridan's oil-country power drama"
+    },
+    {
+      "title": "The Day of the Jackal",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.2,
+      "why": "The slickest assassin thriller on TV"
+    },
+    {
+      "title": "The Gentlemen",
+      "year": 2024,
+      "type": "series",
+      "rating": 7.9,
+      "why": "Guy Ritchie's crime world, perfectly cast"
+    },
+    {
+      "title": "Solo Leveling",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.7,
+      "why": "The anime power fantasy breaking records"
+    },
+    {
+      "title": "Arcane",
+      "year": 2021,
+      "type": "series",
+      "rating": 8.7,
+      "why": "Animation this good shouldn't exist"
+    },
+    {
+      "title": "Breaking Bad",
+      "year": 2008,
+      "type": "series",
+      "rating": 9.0,
+      "why": "The greatest TV drama ever made, period"
+    },
+    {
+      "title": "One Piece",
+      "year": 1999,
+      "type": "series",
+      "rating": 8.8,
+      "why": "The pirate saga a whole generation loves"
+    },
+    {
+      "title": "Daredevil: Born Again",
+      "year": 2025,
+      "type": "series",
+      "rating": 8.1,
+      "why": "Daredevil done dark, the way fans wanted"
+    },
+    {
+      "title": "A Knight of the Seven Kingdoms",
+      "year": 2026,
+      "type": "series",
+      "rating": 8.4,
+      "why": "Game of Thrones, smaller and warmer"
+    },
+    {
+      "title": "Lanterns",
+      "year": 2026,
+      "type": "series",
+      "rating": 8.2,
+      "why": "True Detective meets Green Lantern"
+    },
+    {
+      "title": "VisionQuest",
+      "year": 2026,
+      "type": "series",
+      "rating": 8.2,
+      "why": "Vision's story continues in the MCU"
+    },
+    {
+      "title": "High Potential",
+      "year": 2024,
+      "type": "series",
+      "rating": 8.2,
+      "why": "The crime procedural everyone binges"
+    },
+    {
+      "title": "3 Body Problem",
+      "year": 2024,
+      "type": "series",
+      "rating": 7.5,
+      "why": "The sci-fi mystery that breaks your brain"
+    }
+  ]
+}
