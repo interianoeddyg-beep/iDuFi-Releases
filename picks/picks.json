@@ -1,6 +1,6 @@
 {
- "edition": 3,
- "generated": "2026-11-27",
+ "edition": 4,
+ "generated": "2026-12-07",
  "picks": [
   {
    "title": "The Odyssey",
@@ -14,7 +14,7 @@
    "title": "Spider-Man: Brand New Day",
    "year": 2026,
    "type": "movie",
-   "rating": 8.5,
+   "rating": 8.4,
    "why": "Spidey's biggest swing since No Way Home",
    "why_es": "El regreso más grande de Spidey"
   },
@@ -27,36 +27,60 @@
    "why_es": "Un alien que te roba el corazón"
   },
   {
-   "title": "Obsession",
+   "title": "Michael",
    "year": 2026,
    "type": "movie",
-   "rating": 8.2,
-   "why": "The thriller twist nobody saw coming",
-   "why_es": "El giro que nadie vio venir"
+   "rating": 8.6,
+   "why": "The King of Pop biopic breaking records",
+   "why_es": "El Rey del Pop rompe récords"
   },
   {
-   "title": "Heart of the Beast",
+   "title": "Avatar Aang: The Last Airbender",
    "year": 2026,
    "type": "movie",
-   "rating": 7.9,
-   "why": "Gritty war epic audiences keep finding",
-   "why_es": "Épica de guerra que todos descubren"
+   "rating": 8.9,
+   "why": "Aang's story, finally done right",
+   "why_es": "Aang, por fin como merecía"
   },
   {
-   "title": "Resident Evil",
+   "title": "Clayface",
    "year": 2026,
+   "type": "movie",
+   "rating": 7.6,
+   "why": "DC's horror take on a classic villain",
+   "why_es": "El villano de DC, ahora de terror"
+  },
+  {
+   "title": "Superman",
+   "year": 2025,
+   "type": "movie",
+   "rating": 7.3,
+   "why": "James Gunn's Man of Steel soars again",
+   "why_es": "El Hombre de Acero vuela de nuevo"
+  },
+  {
+   "title": "One Battle After Another",
+   "year": 2025,
+   "type": "movie",
+   "rating": 7.3,
+   "why": "PTA's wild chase, DiCaprio at full tilt",
+   "why_es": "La persecución salvaje de PTA"
+  },
+  {
+   "title": "The Wild Robot",
+   "year": 2024,
+   "type": "movie",
+   "rating": 8.3,
+   "why": "A robot, a gosling, a whole lot of heart",
+   "why_es": "Un robot, un ganso y mucho corazón"
+  },
+  {
+   "title": "Inside Out 2",
+   "year": 2024,
    "type": "movie",
    "rating": 7.5,
-   "why": "The franchise reboot fans actually wanted",
-   "why_es": "El reinicio que los fans pedían"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "type": "movie",
-   "rating": 7.8,
-   "why": "Haymitch's games — the prequel that hits",
-   "why_es": "Los juegos de Haymitch, duele y pega"
+   "why": "Riley's feelings meet Anxiety — chaos",
+   "why_es": "Ansiedad llega y todo se descontrola"
   },
   {
    "title": "Toy Story 5",
@@ -65,14 +89,6 @@
    "rating": 8.2,
    "why": "Woody and Buzz ride again, bring tissues",
    "why_es": "Woody y Buzz vuelven, trae pañuelos"
-  },
-  {
-   "title": "Michael",
-   "year": 2026,
-   "type": "movie",
-   "rating": 8.6,
-   "why": "The King of Pop biopic breaking records",
-   "why_es": "El Rey del Pop rompe récords"
   },
   {
    "title": "The Super Mario Galaxy Movie",
@@ -147,52 +163,20 @@
    "why_es": "El éxito más irreverente de Marvel"
   },
   {
-   "title": "Colony",
-   "year": 2026,
-   "type": "movie",
-   "rating": 8.2,
-   "why": "Alien invasion thriller, seriously tense",
-   "why_es": "Invasión alienígena, tensión seria"
-  },
-  {
-   "title": "Insidious: Out of the Further",
-   "year": 2026,
-   "type": "movie",
-   "rating": 7.6,
-   "why": "The horror sequel that delivers the scares",
-   "why_es": "La secuela de terror que sí asusta"
-  },
-  {
-   "title": "Shelter",
-   "year": 2026,
-   "type": "movie",
-   "rating": 7.7,
-   "why": "Lean, mean survival thriller, no filler",
-   "why_es": "Thriller de supervivencia, sin relleno"
-  },
-  {
-   "title": "Hoppers",
+   "title": "Obsession",
    "year": 2026,
    "type": "movie",
    "rating": 8.1,
-   "why": "Pixar's sweetest adventure in years",
-   "why_es": "La aventura más dulce de Pixar"
+   "why": "The thriller twist nobody saw coming",
+   "why_es": "El giro que nadie vio venir"
   },
   {
-   "title": "Disclosure Day",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "year": 2026,
    "type": "movie",
-   "rating": 7.4,
-   "why": "Spielberg returns to UFO territory",
-   "why_es": "Spielberg vuelve a los ovnis"
-  },
-  {
-   "title": "Avatar Aang: The Last Airbender",
-   "year": 2026,
-   "type": "movie",
-   "rating": 9.0,
-   "why": "Aang's story, finally done right",
-   "why_es": "Aang, por fin como merecía"
+   "rating": 7.6,
+   "why": "Haymitch's games — the prequel that hits",
+   "why_es": "Los juegos de Haymitch, duele y pega"
   },
   {
    "title": "Godzilla Minus Zero",
@@ -203,49 +187,36 @@
    "why_es": "Godzilla más oscuro y mejor"
   },
   {
-   "title": "Society of the Snow",
-   "year": 2023,
+   "title": "Whalefall",
+   "year": 2026,
    "type": "movie",
-   "rating": 7.9,
-   "why": "The Andes survival story that stuns",
-   "why_es": "La historia de los Andes que impacta",
-   "lang": "es"
+   "rating": 7.2,
+   "why": "Trapped in a whale, racing the clock",
+   "why_es": "Atrapado en una ballena, contra el reloj"
   },
   {
-   "title": "The Platform",
-   "year": 2019,
+   "title": "You Can See Everything",
+   "year": 2026,
    "type": "movie",
-   "rating": 7.0,
-   "why": "Spain's brutal thriller phenomenon",
-   "why_es": "El thriller español que conquistó al mundo",
-   "lang": "es"
+   "rating": 8.3,
+   "why": "A mystery that keeps you guessing",
+   "why_es": "Un misterio que te mantiene adivinando"
   },
   {
-   "title": "Roma",
-   "year": 2018,
+   "title": "The Substance",
+   "year": 2024,
    "type": "movie",
-   "rating": 7.7,
-   "why": "Cuaron's black-and-white masterpiece",
-   "why_es": "La obra maestra de Cuarón",
-   "lang": "es"
+   "rating": 7.1,
+   "why": "The body-horror hit everyone argued over",
+   "why_es": "El horror corporal del que todos hablan"
   },
   {
-   "title": "Pan's Labyrinth",
-   "year": 2006,
+   "title": "Chainsaw Man - The Movie: Reze Arc",
+   "year": 2025,
    "type": "movie",
-   "rating": 7.8,
-   "why": "Del Toro's dark fairy tale classic",
-   "why_es": "El clásico cuento oscuro de Del Toro",
-   "lang": "es"
-  },
-  {
-   "title": "The Secret in Their Eyes",
-   "year": 2009,
-   "type": "movie",
-   "rating": 8.0,
-   "why": "Argentina's Oscar-winning crime gem",
-   "why_es": "La joya argentina ganadora del Óscar",
-   "lang": "es"
+   "rating": 8.5,
+   "why": "Anime's bloodiest romance, big-screen size",
+   "why_es": "El romance más sangriento del anime"
   },
   {
    "title": "MobLand",
@@ -254,14 +225,6 @@
    "rating": 8.7,
    "why": "Tom Hardy crime saga, TV's top obsession",
    "why_es": "La saga criminal de Tom Hardy"
-  },
-  {
-   "title": "Tulsa King",
-   "year": 2022,
-   "type": "series",
-   "rating": 8.3,
-   "why": "Stallone's mob empire keeps growing",
-   "why_es": "El imperio de Stallone sigue creciendo"
   },
   {
    "title": "The Pitt",
@@ -280,12 +243,36 @@
    "why_es": "Dexter volvió, mejor que el final"
   },
   {
-   "title": "Fallout",
+   "title": "Dutton Ranch",
+   "year": 2026,
+   "type": "series",
+   "rating": 9.1,
+   "why": "Yellowstone's next chapter, Dutton-sized",
+   "why_es": "El nuevo capítulo de Yellowstone"
+  },
+  {
+   "title": "Pluribus",
+   "year": 2025,
+   "type": "series",
+   "rating": 7.9,
+   "why": "Vince Gilligan's strangest show yet",
+   "why_es": "Lo más extraño de Vince Gilligan"
+  },
+  {
+   "title": "Adolescence",
+   "year": 2025,
+   "type": "series",
+   "rating": 7.8,
+   "why": "One shot, one boy, a gut-punch of a drama",
+   "why_es": "Un plano, un niño, un drama brutal"
+  },
+  {
+   "title": "The Penguin",
    "year": 2024,
    "type": "series",
-   "rating": 8.1,
-   "why": "The wasteland everyone keeps quoting",
-   "why_es": "El páramo que todos citan"
+   "rating": 8.4,
+   "why": "Gotham's underworld, Farrell unleashed",
+   "why_es": "El inframundo de Gotham, Farrell desatado"
   },
   {
    "title": "Shōgun",
@@ -294,6 +281,14 @@
    "rating": 8.4,
    "why": "The Emmy-sweeping samurai epic",
    "why_es": "La épica samurái que arrasó en premios"
+  },
+  {
+   "title": "Fallout",
+   "year": 2024,
+   "type": "series",
+   "rating": 8.1,
+   "why": "The wasteland everyone keeps quoting",
+   "why_es": "El páramo que todos citan"
   },
   {
    "title": "IT: Welcome to Derry",
@@ -352,22 +347,6 @@
    "why_es": "La mejor serie de la historia, punto"
   },
   {
-   "title": "One Piece",
-   "year": 1999,
-   "type": "series",
-   "rating": 8.8,
-   "why": "The pirate saga a whole generation loves",
-   "why_es": "La saga pirata de una generación"
-  },
-  {
-   "title": "Daredevil: Born Again",
-   "year": 2025,
-   "type": "series",
-   "rating": 8.1,
-   "why": "Daredevil done dark, the way fans wanted",
-   "why_es": "Daredevil oscuro, como debe ser"
-  },
-  {
    "title": "A Knight of the Seven Kingdoms",
    "year": 2026,
    "type": "series",
@@ -376,36 +355,93 @@
    "why_es": "El mundo de Thrones, más humano"
   },
   {
-   "title": "Lanterns",
-   "year": 2026,
+   "title": "Tulsa King",
+   "year": 2022,
    "type": "series",
-   "rating": 8.2,
-   "why": "True Detective meets Green Lantern",
-   "why_es": "Misterio policial con Green Lantern"
+   "rating": 8.3,
+   "why": "Stallone's mob empire keeps growing",
+   "why_es": "El imperio de Stallone sigue creciendo"
   },
   {
-   "title": "VisionQuest",
+   "title": "La Bola Negra",
    "year": 2026,
-   "type": "series",
-   "rating": 8.2,
-   "why": "Vision's story continues in the MCU",
-   "why_es": "La historia de Vision continúa"
+   "type": "movie",
+   "rating": 7.8,
+   "why": "Almodóvar's latest, already turning heads",
+   "why_es": "Lo nuevo de Almodóvar, ya da que hablar",
+   "lang": "es"
   },
   {
-   "title": "High Potential",
+   "title": "Accidental Partners",
+   "year": 2026,
+   "type": "movie",
+   "rating": 8.8,
+   "why": "Spain's surprise hit of the year",
+   "why_es": "La sorpresa española del año",
+   "lang": "es"
+  },
+  {
+   "title": "Facing El Chapo",
+   "year": 2026,
+   "type": "movie",
+   "rating": 8.7,
+   "why": "El Chapo's story, from the inside",
+   "why_es": "La historia de El Chapo, desde dentro",
+   "lang": "es"
+  },
+  {
+   "title": "No One Will Miss Us",
    "year": 2024,
    "type": "series",
-   "rating": 8.2,
-   "why": "The crime procedural everyone binges",
-   "why_es": "El procedimental que todos maratonean"
+   "rating": 8.8,
+   "why": "Mexico's sharp, bingeable teen drama",
+   "why_es": "El drama juvenil mexicano que engancha",
+   "lang": "es"
   },
   {
-   "title": "3 Body Problem",
-   "year": 2024,
-   "type": "series",
-   "rating": 7.5,
-   "why": "The sci-fi mystery that breaks your brain",
-   "why_es": "El misterio que te vuela la cabeza"
+   "title": "Society of the Snow",
+   "year": 2023,
+   "type": "movie",
+   "rating": 7.9,
+   "why": "The Andes survival story that stuns",
+   "why_es": "La historia de los Andes que impacta",
+   "lang": "es"
+  },
+  {
+   "title": "The Platform",
+   "year": 2019,
+   "type": "movie",
+   "rating": 7.0,
+   "why": "Spain's brutal thriller phenomenon",
+   "why_es": "El thriller español que conquistó al mundo",
+   "lang": "es"
+  },
+  {
+   "title": "Roma",
+   "year": 2018,
+   "type": "movie",
+   "rating": 7.7,
+   "why": "Cuaron's black-and-white masterpiece",
+   "why_es": "La obra maestra de Cuarón",
+   "lang": "es"
+  },
+  {
+   "title": "Pan's Labyrinth",
+   "year": 2006,
+   "type": "movie",
+   "rating": 7.8,
+   "why": "Del Toro's dark fairy tale classic",
+   "why_es": "El clásico cuento oscuro de Del Toro",
+   "lang": "es"
+  },
+  {
+   "title": "The Secret in Their Eyes",
+   "year": 2009,
+   "type": "movie",
+   "rating": 8.0,
+   "why": "Argentina's Oscar-winning crime gem",
+   "why_es": "La joya argentina ganadora del Óscar",
+   "lang": "es"
   },
   {
    "title": "Money Heist",
@@ -432,7 +468,7 @@
    "rating": 7.6,
    "lang": "es",
    "why": "A morgue mystery that keeps twisting",
-   "why_es": "Un misterio en la morgue que no deja de girar"
+   "why_es": "Un misterio en la morgue que no para"
   },
   {
    "title": "The Orphanage",
@@ -440,8 +476,8 @@
    "type": "movie",
    "rating": 7.4,
    "lang": "es",
-   "why": "The ghost story that redefined Spanish horror",
-   "why_es": "La historia de fantasmas que redefinió el terror español"
+   "why": "The ghost story that redefined horror",
+   "why_es": "La casa encantada que redefinió el terror"
   },
   {
    "title": "La isla mínima",
@@ -467,8 +503,8 @@
    "type": "movie",
    "rating": 7.6,
    "lang": "es",
-   "why": "Almodovar's women carry the dead and the living",
-   "why_es": "Las mujeres de Almodóvar cargan a los muertos y a los vivos"
+   "why": "Almodóvar's women, the dead and living",
+   "why_es": "Las mujeres de Almodóvar y sus muertos"
   },
   {
    "title": "Mar adentro",
@@ -495,7 +531,7 @@
    "rating": 7.1,
    "lang": "es",
    "why": "Javier Bardem runs a factory of lies",
-   "why_es": "Javier Bardem dirige una fábrica de mentiras"
+   "why_es": "Bardem dirige una fábrica de mentiras"
   },
   {
    "title": "Nowhere",
@@ -503,8 +539,8 @@
    "type": "movie",
    "rating": 6.4,
    "lang": "es",
-   "why": "Alone at sea in a container, fighting to survive",
-   "why_es": "Sola en alta mar en un contenedor, luchando por sobrevivir"
+   "why": "Alone at sea in a container, surviving",
+   "why_es": "Sola en el mar, luchando por sobrevivir"
   },
   {
    "title": "El espinazo del diablo",
@@ -513,7 +549,7 @@
    "rating": 7.4,
    "lang": "es",
    "why": "Del Toro's haunting civil-war ghost story",
-   "why_es": "El cuento de fantasmas de del Toro en la guerra civil"
+   "why_es": "Fantasmas de del Toro en la Guerra Civil"
   },
   {
    "title": "Celda 211",
@@ -549,7 +585,7 @@
    "rating": 7.5,
    "lang": "es",
    "why": "1920s Madrid, four women, one switchboard",
-   "why_es": "Madrid años 20, cuatro mujeres, una central telefónica"
+   "why_es": "Madrid años 20, cuatro mujeres valientes"
   },
   {
    "title": "The Snow Girl",
@@ -557,8 +593,8 @@
    "type": "series",
    "rating": 7.2,
    "lang": "es",
-   "why": "A missing girl, a journalist who won't stop",
-   "why_es": "Una niña desaparecida, una periodista que no se rinde"
+   "why": "A missing girl, one relentless journalist",
+   "why_es": "Una niña perdida y una periodista tenaz"
   },
   {
    "title": "The Innocent",
@@ -566,8 +602,8 @@
    "type": "series",
    "rating": 7.8,
    "lang": "es",
-   "why": "Harlan Coben's Spanish thriller, twist after twist",
-   "why_es": "El thriller español de Harlan Coben, giro tras giro"
+   "why": "Coben's Spanish thriller, twist after twist",
+   "why_es": "Thriller español de Coben, giro tras giro"
   },
   {
    "title": "Wrong Side of the Tracks",
@@ -575,8 +611,8 @@
    "type": "series",
    "rating": 7.0,
    "lang": "es",
-   "why": "A grandfather takes on the neighborhood dealers",
-   "why_es": "Un abuelo se enfrenta a los narcos del barrio"
+   "why": "A grandfather takes on the local dealers",
+   "why_es": "Un abuelo contra los narcos del barrio"
   },
   {
    "title": "Berlín",
@@ -585,7 +621,7 @@
    "rating": 7.0,
    "lang": "es",
    "why": "Money Heist's Berlin pulls his own heist",
-   "why_es": "Berlín, de La casa de papel, hace su propio robo"
+   "why_es": "Berlín hace su propio gran robo"
   },
   {
    "title": "The Minions of Midas",
@@ -594,7 +630,7 @@
    "rating": 6.6,
    "lang": "es",
    "why": "A blackmail letter that kills on schedule",
-   "why_es": "Una carta de chantaje que mata puntualmente"
+   "why_es": "Un chantaje que mata puntualmente"
   }
  ]
 }
