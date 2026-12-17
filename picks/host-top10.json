@@ -1,5 +1,5 @@
 {
-  "note": "Top 10 by your Host — Lisa updates this file manually every Friday. Array order is the rank, #1 first. Copy to picks/host-top10.json in the iDuFi-Releases repo to publish without an app update.",
+  "note": "Top 10 by your Host — Lisa updates this file manually every Friday. Array order is the rank, #1 first. GUARDRAIL: every pick must be verified present in the provider catalogue (signature match in the Shield DB) before publishing — no gaps in rank numbers. Spanish/original titles go in aliases. Publish to picks/host-top10.json in the iDuFi-Releases repo.",
   "picks": [
     {
       "lang": "en",
@@ -11,11 +11,14 @@
     },
     {
       "lang": "es",
-      "title": "The Invisible Guest",
+      "title": "El cuerpo",
       "type": "movie",
-      "why": "Locked hotel room, dead lover, money everywhere — every version of the story is lying about something.",
-      "why_es": "Cuarto cerrado, amante muerta, dinero por todos lados — cada versión de la historia esconde algo.",
-      "year": 2016
+      "year": 2012,
+      "aliases": [
+        "The Body"
+      ],
+      "why": "A corpse vanishes from the morgue and every answer opens a worse question — from the director of The Invisible Guest.",
+      "why_es": "Un cadáver desaparece de la morgue y cada respuesta abre una pregunta peor — del director de Contratiempo."
     },
     {
       "lang": "en",
@@ -51,11 +54,14 @@
     },
     {
       "lang": "es",
-      "title": "Wild Tales",
+      "title": "Celda 211",
       "type": "movie",
-      "why": "Six stories of people finally snapping — the road-rage one alone is worth your night.",
-      "why_es": "Seis historias de gente que por fin explota — la del pleito en la carretera vale tu noche.",
-      "year": 2014
+      "year": 2009,
+      "aliases": [
+        "Cell 211"
+      ],
+      "why": "A prison guard gets trapped inside a riot and has to become one of the inmates to survive it.",
+      "why_es": "Un guardia queda atrapado en un motín carcelario y tiene que volverse uno de los presos para sobrevivir."
     },
     {
       "lang": "en",
