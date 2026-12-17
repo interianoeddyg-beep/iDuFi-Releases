@@ -1,0 +1,86 @@
+{
+  "note": "Top 10 by your Host — Lisa updates this file manually every Friday. Array order is the rank, #1 first. Copy to picks/host-top10.json in the iDuFi-Releases repo to publish without an app update.",
+  "picks": [
+    {
+      "lang": "en",
+      "title": "Upgrade",
+      "type": "movie",
+      "why": "A paralyzed man gets an AI chip that can move his body for revenge — and it starts making its own decisions.",
+      "why_es": "Un hombre paralizado recibe un chip que mueve su cuerpo para vengarse — y el chip empieza a decidir solo.",
+      "year": 2018
+    },
+    {
+      "lang": "es",
+      "title": "The Invisible Guest",
+      "type": "movie",
+      "why": "Locked hotel room, dead lover, money everywhere — every version of the story is lying about something.",
+      "why_es": "Cuarto cerrado, amante muerta, dinero por todos lados — cada versión de la historia esconde algo.",
+      "year": 2016
+    },
+    {
+      "lang": "en",
+      "title": "Rebel Ridge",
+      "type": "movie",
+      "why": "Corrupt small-town cops steal the wrong man's money. He stays polite way longer than they deserve.",
+      "why_es": "Policías corruptos le roban al hombre equivocado. Él se mantiene educado más de lo que merecen.",
+      "year": 2024
+    },
+    {
+      "lang": "en",
+      "title": "Godzilla Minus One",
+      "type": "movie",
+      "why": "Not a monster movie with people in it — a broken man trying to live, and Godzilla will not let him.",
+      "why_es": "No es solo un monstruo: es un hombre roto tratando de vivir, y Godzilla no lo deja.",
+      "year": 2023
+    },
+    {
+      "lang": "en",
+      "title": "Barbarian",
+      "type": "movie",
+      "why": "Double-booked Airbnb, one creepy stranger, and a basement door you are begging her not to open.",
+      "why_es": "Un Airbnb reservado dos veces, un extraño raro y una puerta del sótano que ruegas que no abra.",
+      "year": 2022
+    },
+    {
+      "lang": "en",
+      "title": "The Wild Robot",
+      "type": "movie",
+      "why": "A robot learns to be a mom on an island full of animals — yes, it will get you, no, I won't warn you when.",
+      "why_es": "Una robot aprende a ser mamá en una isla de animales — sí, te va a pegar, y no te digo cuándo.",
+      "year": 2024
+    },
+    {
+      "lang": "es",
+      "title": "Wild Tales",
+      "type": "movie",
+      "why": "Six stories of people finally snapping — the road-rage one alone is worth your night.",
+      "why_es": "Seis historias de gente que por fin explota — la del pleito en la carretera vale tu noche.",
+      "year": 2014
+    },
+    {
+      "lang": "en",
+      "title": "Severance",
+      "type": "series",
+      "why": "Work-you and home-you are two different people, and work-you is starting to ask questions.",
+      "why_es": "Tu yo del trabajo y tu yo de casa son personas distintas, y el del trabajo ya empezó a preguntar.",
+      "year": 2022
+    },
+    {
+      "lang": "en",
+      "title": "The Raid",
+      "type": "movie",
+      "why": "One building, thirty floors of killers, zero wasted minutes — this is the action movie John Wick studied.",
+      "why_es": "Un edificio, treinta pisos de asesinos, cero minutos perdidos — de aquí estudió John Wick.",
+      "year": 2011
+    },
+    {
+      "lang": "en",
+      "title": "Dungeons & Dragons: Honor Among Thieves",
+      "type": "movie",
+      "why": "Guardians energy, a heist crew of lovable idiots, and a fat dragon. Trust your Host on this one.",
+      "why_es": "Energía de Guardianes, un equipo de idiotas adorables y un dragón gordo. Confía en tu anfitriona.",
+      "year": 2023
+    }
+  ],
+  "updated": "2026-12-18"
+}
