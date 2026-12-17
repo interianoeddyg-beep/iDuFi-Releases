@@ -1,0 +1,92 @@
+{
+  "note": "Top 10 for Eddu — Lisa's manual seeds for Eddy's personal hybrid row. The app pins the top 3, boosts the rest, reranks/fills from his watch signals, excludes watched, provider-carried only. Manual picks render with a + next to the rank. Lisa updates Fridays with picks/host-top10.json. GUARDRAIL: verify provider-carried before publishing.",
+  "picks": [
+    {
+      "lang": "en",
+      "title": "The Guest",
+      "type": "movie",
+      "why": "A polite soldier moves in with a grieving family and the politeness is the scariest part — tight, mean, Upgrade energy.",
+      "why_es": "Un soldado educado se muda con una familia en duelo y la educación es lo más aterrador.",
+      "year": 2014
+    },
+    {
+      "lang": "en",
+      "title": "Coherence",
+      "type": "movie",
+      "why": "A dinner party, a comet, and reality splitting into versions — 89 minutes, no wasted scene.",
+      "why_es": "Una cena, un cometa y la realidad partiéndose en versiones — 89 minutos sin desperdicio.",
+      "year": 2013
+    },
+    {
+      "aliases": [
+        "The Skin I Live In"
+      ],
+      "lang": "es",
+      "title": "La piel que habito",
+      "type": "movie",
+      "year": 2011,
+      "why": "Spanish thriller: a surgeon keeps a woman locked in his house and every answer is worse than the question.",
+      "why_es": "Thriller español: un cirujano mantiene a una mujer encerrada y cada respuesta es peor que la pregunta."
+    },
+    {
+      "lang": "en",
+      "title": "Hell or High Water",
+      "type": "movie",
+      "year": 2016,
+      "why": "Two brothers rob banks to save the family ranch, Jeff Bridges hunts them — modern western, zero fat.",
+      "why_es": "Dos hermanos roban bancos para salvar el rancho familiar — western moderno, cero relleno."
+    },
+    {
+      "lang": "en",
+      "title": "Possessor",
+      "type": "movie",
+      "why": "An assassin possesses other people's bodies to kill — Upgrade's darker, weirder cousin.",
+      "why_es": "Una asesina posee cuerpos ajenos para matar — el primo oscuro y raro de Upgrade.",
+      "year": 2020
+    },
+    {
+      "lang": "en",
+      "title": "Oldboy",
+      "type": "movie",
+      "year": 2003,
+      "why": "Locked in a room for 15 years, released with five days to find out why — the hallway fight alone earns it.",
+      "why_es": "Encerrado 15 años, liberado con cinco días para saber por qué — la pelea del pasillo lo vale todo."
+    },
+    {
+      "lang": "en",
+      "title": "Green Room",
+      "type": "movie",
+      "why": "A punk band trapped in a room, neo-Nazis outside the door — 95 minutes of pure pressure.",
+      "why_es": "Una banda punk atrapada en un cuarto con neonazis afuera — 95 minutos de presión pura.",
+      "year": 2015
+    },
+    {
+      "aliases": [
+        "Marshland"
+      ],
+      "lang": "es",
+      "title": "La isla mínima",
+      "type": "movie",
+      "why": "Two detectives, a swamp, missing girls — Spanish True Detective energy, gorgeous and grim.",
+      "why_es": "Dos detectives, un pantano, chicas desaparecidas — energía de True Detective a la española.",
+      "year": 2014
+    },
+    {
+      "lang": "en",
+      "title": "Searching",
+      "type": "movie",
+      "why": "A dad hunts for his missing daughter entirely through screens — you will not look away.",
+      "why_es": "Un padre busca a su hija desaparecida solo a través de pantallas — no vas a poder mirar a otro lado.",
+      "year": 2018
+    },
+    {
+      "lang": "en",
+      "title": "Nobody",
+      "type": "movie",
+      "why": "A boring suburban dad turns out to be the last man you should rob — John Wick writers, tight 92 minutes.",
+      "why_es": "Un papá aburrido resulta ser el último hombre al que debiste robar — 92 minutos apretados.",
+      "year": 2021
+    }
+  ],
+  "updated": "2026-12-16"
+}
