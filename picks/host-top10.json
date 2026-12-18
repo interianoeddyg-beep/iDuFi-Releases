@@ -3,88 +3,88 @@
   "picks": [
     {
       "lang": "en",
-      "title": "Upgrade",
+      "title": "Monkey Man",
       "type": "movie",
-      "why": "A paralyzed man gets an AI chip that can move his body for revenge — and it starts making its own decisions.",
-      "why_es": "Un hombre paralizado recibe un chip que mueve su cuerpo para vengarse — y el chip empieza a decidir solo.",
-      "year": 2018
-    },
-    {
-      "lang": "es",
-      "title": "El cuerpo",
-      "type": "movie",
-      "year": 2012,
-      "aliases": [
-        "The Body"
-      ],
-      "why": "A corpse vanishes from the morgue and every answer opens a worse question — from the director of The Invisible Guest.",
-      "why_es": "Un cadáver desaparece de la morgue y cada respuesta abre una pregunta peor — del director de Contratiempo."
-    },
-    {
-      "lang": "en",
-      "title": "Rebel Ridge",
-      "type": "movie",
-      "why": "Corrupt small-town cops steal the wrong man's money. He stays polite way longer than they deserve.",
-      "why_es": "Policías corruptos le roban al hombre equivocado. Él se mantiene educado más de lo que merecen.",
+      "why": "A nobody in an underground fight club decides the rich men who ruined his life are finally going to pay — John Wick energy, hungrier heart.",
+      "why_es": "Un don nadie de las peleas clandestinas decide que los ricos que arruinaron su vida van a pagar — energía John Wick, con más hambre.",
       "year": 2024
     },
     {
-      "lang": "en",
-      "title": "Godzilla Minus One",
+      "lang": "es",
+      "title": "La sociedad de la nieve",
       "type": "movie",
-      "why": "Not a monster movie with people in it — a broken man trying to live, and Godzilla will not let him.",
-      "why_es": "No es solo un monstruo: es un hombre roto tratando de vivir, y Godzilla no lo deja.",
+      "year": 2023,
+      "aliases": [
+        "Society of the Snow"
+      ],
+      "why": "A plane crashes in the Andes and the survivors have to become a family to stay alive — bring tissues, trust your Host.",
+      "why_es": "Un avión cae en los Andes y los sobrevivientes tienen que volverse familia para seguir vivos — trae pañuelos, confía en tu anfitriona."
+    },
+    {
+      "lang": "en",
+      "title": "Hit Man",
+      "type": "movie",
+      "why": "A fake hitman who is a little too good at pretending — then a client makes him want to stay in character.",
+      "why_es": "Un sicario falso demasiado bueno fingiendo — hasta que una clienta hace que quiera quedarse en el personaje.",
       "year": 2023
     },
     {
       "lang": "en",
-      "title": "Barbarian",
+      "title": "Talk to Me",
       "type": "movie",
-      "why": "Double-booked Airbnb, one creepy stranger, and a basement door you are begging her not to open.",
-      "why_es": "Un Airbnb reservado dos veces, un extraño raro y una puerta del sótano que ruegas que no abra.",
+      "why": "Teens use an embalmed hand to party with the dead for 90 seconds at a time. Somebody always goes over the limit.",
+      "why_es": "Unos jóvenes usan una mano embalsamada para hablar con los muertos 90 segundos. Alguien siempre se pasa del límite.",
+      "year": 2023
+    },
+    {
+      "lang": "en",
+      "title": "Slow Horses",
+      "type": "series",
+      "why": "Disgraced spies exiled to a dumping-ground office, led by the rudest boss in London — funny, mean, addictive.",
+      "why_es": "Espías caídos en desgracia exiliados a una oficina de castigo, con el jefe más grosero de Londres — graciosa, cruel, adictiva.",
       "year": 2022
     },
     {
       "lang": "en",
-      "title": "The Wild Robot",
+      "title": "Prey",
       "type": "movie",
-      "why": "A robot learns to be a mom on an island full of animals — yes, it will get you, no, I won't warn you when.",
-      "why_es": "Una robot aprende a ser mamá en una isla de animales — sí, te va a pegar, y no te digo cuándo.",
-      "year": 2024
+      "why": "A young Comanche hunter versus a Predator with better tech — the best Predator movie since the original, fight me.",
+      "why_es": "Una joven cazadora comanche contra un Depredador con mejor tecnología — la mejor de la saga desde la original.",
+      "year": 2022
     },
     {
       "lang": "es",
-      "title": "Celda 211",
+      "title": "El hoyo",
       "type": "movie",
-      "year": 2009,
+      "year": 2019,
       "aliases": [
-        "Cell 211"
+        "The Platform"
       ],
-      "why": "A prison guard gets trapped inside a riot and has to become one of the inmates to survive it.",
-      "why_es": "Un guardia queda atrapado en un motín carcelario y tiene que volverse uno de los presos para sobrevivir."
+      "why": "A vertical prison where food descends floor by floor and the top eats everything — 94 minutes, you will argue about it after.",
+      "why_es": "Una prisión vertical donde la comida baja piso por piso y los de arriba se lo comen todo — 94 minutos y vas a discutirla después."
     },
     {
       "lang": "en",
-      "title": "Severance",
-      "type": "series",
-      "why": "Work-you and home-you are two different people, and work-you is starting to ask questions.",
-      "why_es": "Tu yo del trabajo y tu yo de casa son personas distintas, y el del trabajo ya empezó a preguntar.",
+      "title": "The Menu",
+      "type": "movie",
+      "why": "Rich foodies pay a fortune for a chef's tasting menu, and every course is a threat.",
+      "why_es": "Ricos foodies pagan una fortuna por el menú de un chef, y cada plato es una amenaza.",
       "year": 2022
     },
     {
       "lang": "en",
-      "title": "The Raid",
+      "title": "Violent Night",
       "type": "movie",
-      "why": "One building, thirty floors of killers, zero wasted minutes — this is the action movie John Wick studied.",
-      "why_es": "Un edificio, treinta pisos de asesinos, cero minutos perdidos — de aquí estudió John Wick.",
-      "year": 2011
+      "why": "It's Christmas week, so: Santa is real, he is tired, and mercenaries just ruined his night. He fights back.",
+      "why_es": "Es semana de Navidad: Santa es real, está cansado y unos mercenarios arruinaron su noche. Él pelea de vuelta.",
+      "year": 2022
     },
     {
       "lang": "en",
-      "title": "Dungeons & Dragons: Honor Among Thieves",
+      "title": "Missing",
       "type": "movie",
-      "why": "Guardians energy, a heist crew of lovable idiots, and a fat dragon. Trust your Host on this one.",
-      "why_es": "Energía de Guardianes, un equipo de idiotas adorables y un dragón gordo. Confía en tu anfitriona.",
+      "why": "A daughter hunts for her vanished mom entirely through screens — from the Searching team, just as relentless.",
+      "why_es": "Una hija busca a su mamá desaparecida solo a través de pantallas — del equipo de Searching, igual de implacable.",
       "year": 2023
     }
   ],
