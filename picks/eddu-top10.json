@@ -58,14 +58,14 @@
     },
     {
       "lang": "es",
-      "title": "Que Dios nos perdone",
+      "title": "La isla mínima",
       "type": "movie",
-      "year": 2016,
+      "year": 2014,
       "aliases": [
-        "May God Save Us"
+        "Marshland"
       ],
-      "why": "Two broken Madrid detectives hunting a killer during a papal visit — Spanish True Detective grit.",
-      "why_es": "Dos detectives rotos en Madrid cazando a un asesino durante la visita del Papa — crudeza a lo True Detective."
+      "why": "Two detectives hunt missing girls in the Andalusian marshes — Spanish True Detective grit, slow and suffocating.",
+      "why_es": "Dos detectives buscan niñas desaparecidas en las marismas andaluzas — crudeza a lo True Detective, lenta y asfixiante."
     },
     {
       "lang": "en",
@@ -95,5 +95,5 @@
       "year": 2014
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }
