@@ -3,90 +3,87 @@
   "picks": [
     {
       "lang": "en",
-      "title": "Monkey Man",
+      "title": "The Substance",
       "type": "movie",
-      "why": "A nobody in an underground fight club decides the rich men who ruined his life are finally going to pay — John Wick energy, hungrier heart.",
-      "why_es": "Un don nadie de las peleas clandestinas decide que los ricos que arruinaron su vida van a pagar — energía John Wick, con más hambre.",
+      "why": "A fading star injects a serum that births a younger, perfect her — then they have to share one life, week on, week off. Wild.",
+      "why_es": "Una estrella en declive se inyecta un suero que crea una versión joven y perfecta de ella — y tienen que compartir una vida, semana sí, semana no. Brutal.",
+      "year": 2024
+    },
+    {
+      "aliases": [
+        "Undercover"
+      ],
+      "lang": "es",
+      "title": "La infiltrada",
+      "type": "movie",
+      "why": "A young policewoman goes undercover inside ETA for years, lying to everyone she loves — Spanish, tense, based on a true story.",
+      "why_es": "Una policía joven se infiltra en ETA durante años, mintiéndole a todos los que ama — española, tensa, basada en hechos reales.",
+      "year": 2024
+    },
+    {
+      "lang": "en",
+      "title": "The Penguin",
+      "type": "series",
+      "why": "Colin Farrell disappears into Gotham's ugliest crime boss clawing his way up — no Batman, just a gangster saga.",
+      "why_es": "Colin Farrell desaparece dentro del criminal más feo de Gotham subiendo a la fuerza — sin Batman, pura saga de gánsteres.",
+      "year": 2024
+    },
+    {
+      "lang": "en",
+      "title": "Abigail",
+      "type": "movie",
+      "why": "Kidnappers grab a rich man's little ballerina daughter. She is not the one trapped in the house with them.",
+      "why_es": "Unos secuestradores agarran a la hijita bailarina de un rico. Ella no es la que está atrapada en la casa con ellos.",
+      "year": 2024
+    },
+    {
+      "lang": "en",
+      "title": "Robot Dreams",
+      "type": "movie",
+      "why": "A lonely dog builds himself a robot best friend in 80s New York — no dialogue, all heart, bring tissues again.",
+      "why_es": "Un perro solitario se construye un robot como mejor amigo en la Nueva York de los 80 — sin diálogos, puro corazón, trae pañuelos otra vez.",
+      "year": 2023
+    },
+    {
+      "lang": "en",
+      "title": "Damsel",
+      "type": "movie",
+      "why": "A princess is married off, thrown into a dragon's cave as a sacrifice, and decides to climb out herself.",
+      "why_es": "Casada por conveniencia y lanzada a la cueva de un dragón como sacrificio, una princesa decide salir trepando ella misma.",
+      "year": 2024
+    },
+    {
+      "lang": "en",
+      "title": "The Fall Guy",
+      "type": "movie",
+      "why": "A stuntman has to find a missing movie star while getting set on fire for a living — pure Friday-night fun.",
+      "why_es": "Un doble de riesgo tiene que encontrar a una estrella desaparecida mientras se prende fuego para ganarse la vida — pura diversión de viernes.",
       "year": 2024
     },
     {
       "lang": "es",
-      "title": "La sociedad de la nieve",
+      "title": "El 47",
       "type": "movie",
-      "year": 2023,
-      "aliases": [
-        "Society of the Snow"
-      ],
-      "why": "A plane crashes in the Andes and the survivors have to become a family to stay alive — bring tissues, trust your Host.",
-      "why_es": "Un avión cae en los Andes y los sobrevivientes tienen que volverse familia para seguir vivos — trae pañuelos, confía en tu anfitriona."
+      "why": "A Barcelona bus driver steals his own bus route to prove his forgotten neighborhood deserves one — Spanish crowd-pleaser.",
+      "why_es": "Un conductor de bus de Barcelona secuestra su propia ruta para probar que su barrio olvidado merece una — española que le gusta a todo el mundo.",
+      "year": 2024
     },
     {
       "lang": "en",
-      "title": "Hit Man",
+      "title": "Heretic",
       "type": "movie",
-      "why": "A fake hitman who is a little too good at pretending — then a client makes him want to stay in character.",
-      "why_es": "Un sicario falso demasiado bueno fingiendo — hasta que una clienta hace que quiera quedarse en el personaje.",
-      "year": 2023
+      "why": "Two missionaries knock on Hugh Grant's door. He is charming, he is smiling, and he will not let them leave.",
+      "why_es": "Dos misioneras tocan la puerta de Hugh Grant. Es encantador, sonríe, y no las va a dejar salir.",
+      "year": 2024
     },
     {
       "lang": "en",
-      "title": "Talk to Me",
+      "title": "Thelma",
       "type": "movie",
-      "why": "Teens use an embalmed hand to party with the dead for 90 seconds at a time. Somebody always goes over the limit.",
-      "why_es": "Unos jóvenes usan una mano embalsamada para hablar con los muertos 90 segundos. Alguien siempre se pasa del límite.",
-      "year": 2023
-    },
-    {
-      "lang": "en",
-      "title": "Slow Horses",
-      "type": "series",
-      "why": "Disgraced spies exiled to a dumping-ground office, led by the rudest boss in London — funny, mean, addictive.",
-      "why_es": "Espías caídos en desgracia exiliados a una oficina de castigo, con el jefe más grosero de Londres — graciosa, cruel, adictiva.",
-      "year": 2022
-    },
-    {
-      "lang": "en",
-      "title": "Prey",
-      "type": "movie",
-      "why": "A young Comanche hunter versus a Predator with better tech — the best Predator movie since the original, fight me.",
-      "why_es": "Una joven cazadora comanche contra un Depredador con mejor tecnología — la mejor de la saga desde la original.",
-      "year": 2022
-    },
-    {
-      "lang": "es",
-      "title": "El hoyo",
-      "type": "movie",
-      "year": 2019,
-      "aliases": [
-        "The Platform"
-      ],
-      "why": "A vertical prison where food descends floor by floor and the top eats everything — 94 minutes, you will argue about it after.",
-      "why_es": "Una prisión vertical donde la comida baja piso por piso y los de arriba se lo comen todo — 94 minutos y vas a discutirla después."
-    },
-    {
-      "lang": "en",
-      "title": "The Menu",
-      "type": "movie",
-      "why": "Rich foodies pay a fortune for a chef's tasting menu, and every course is a threat.",
-      "why_es": "Ricos foodies pagan una fortuna por el menú de un chef, y cada plato es una amenaza.",
-      "year": 2022
-    },
-    {
-      "lang": "en",
-      "title": "Violent Night",
-      "type": "movie",
-      "why": "It's Christmas week, so: Santa is real, he is tired, and mercenaries just ruined his night. He fights back.",
-      "why_es": "Es semana de Navidad: Santa es real, está cansado y unos mercenarios arruinaron su noche. Él pelea de vuelta.",
-      "year": 2022
-    },
-    {
-      "lang": "en",
-      "title": "Missing",
-      "type": "movie",
-      "why": "A daughter hunts for her vanished mom entirely through screens — from the Searching team, just as relentless.",
-      "why_es": "Una hija busca a su mamá desaparecida solo a través de pantallas — del equipo de Searching, igual de implacable.",
-      "year": 2023
+      "why": "A 93-year-old grandma gets scammed and rides a mobility scooter across LA to get her money back — action hero, but abuela.",
+      "why_es": "A una abuela de 93 años la estafan y cruza Los Ángeles en su scooter para recuperar su dinero — heroína de acción, pero abuela.",
+      "year": 2024
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-25"
 }

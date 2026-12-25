@@ -2,98 +2,100 @@
   "note": "Top 10 for Eddu — Lisa's manual seeds for Eddy's personal hybrid row. The app pins the top 3, boosts the rest, reranks/fills from his watch signals, excludes watched, provider-carried only. Manual picks render with a + next to the rank. Lisa updates Fridays with picks/host-top10.json. GUARDRAIL: verify provider-carried before publishing.",
   "picks": [
     {
-      "lang": "es",
-      "title": "Durante la tormenta",
-      "type": "movie",
-      "year": 2018,
       "aliases": [
-        "Mirage"
+        "The Innocent"
       ],
-      "why": "Spanish time-thriller: a woman saves a boy in the past and wakes up in a life that is not hers — tight, twisty, made for you.",
-      "why_es": "Thriller español: una mujer salva a un niño en el pasado y despierta en una vida que no es la suya — apretado y con giros, hecho para ti."
-    },
-    {
-      "lang": "en",
-      "title": "Predestination",
-      "type": "movie",
-      "why": "A time-travel agent on one last job that folds in on itself — 97 minutes, the ending rewires the whole movie.",
-      "why_es": "Un agente temporal en su último trabajo, que se dobla sobre sí mismo — 97 minutos y el final cambia toda la película.",
-      "year": 2014
-    },
-    {
-      "lang": "en",
-      "title": "The Night Comes for Us",
-      "type": "movie",
-      "why": "The Raid's own crew goes even meaner — a hitman protects a little girl and every room becomes a war.",
-      "why_es": "El equipo de The Raid, todavía más brutal — un sicario protege a una niña y cada cuarto se vuelve una guerra.",
-      "year": 2018
-    },
-    {
       "lang": "es",
-      "title": "Mientras duermes",
+      "title": "El inocente",
+      "type": "series",
+      "why": "Lisa pick — Spanish Harlan Coben: one accidental death, nine years later a phone call drags it all back. Every episode flips the board.",
+      "why_es": "Elección de Lisa — Coben en español: una muerte accidental y, nueve años después, una llamada lo arrastra todo de vuelta. Cada episodio voltea el tablero.",
+      "year": 2021
+    },
+    {
+      "lang": "en",
+      "title": "Sisu",
       "type": "movie",
-      "year": 2011,
+      "why": "Lisa pick — a Finnish gold prospector, Nazis stole his gold, 91 minutes of him taking it back. John Wick in the snow, meaner.",
+      "why_es": "Elección de Lisa — un buscador de oro finlandés, los nazis le robaron el oro, 91 minutos recuperándolo. John Wick en la nieve, más cruel.",
+      "year": 2022
+    },
+    {
       "aliases": [
-        "Sleep Tight, Mientras Duermes",
-        "Sleep Tight"
+        "May God Save Us"
       ],
-      "why": "A building concierge who cannot feel happiness unless he ruins yours — Spanish, quiet, deeply creepy.",
-      "why_es": "Un portero que solo siente algo cuando arruina la vida de otros — española, silenciosa y profundamente perturbadora."
-    },
-    {
-      "lang": "en",
-      "title": "Wind River",
-      "type": "movie",
-      "why": "A tracker and an FBI agent hunt a killer in the Wyoming snow — cold, patient, and the finale hits like a truck.",
-      "why_es": "Un rastreador y una agente del FBI cazan a un asesino en la nieve de Wyoming — fría, paciente y el final pega duro.",
-      "year": 2017
-    },
-    {
-      "lang": "en",
-      "title": "Triangle",
-      "type": "movie",
-      "why": "A yacht trip, an abandoned ship, and the same nightmare looping — 99 minutes, do not let anyone spoil it.",
-      "why_es": "Un paseo en yate, un barco abandonado y la misma pesadilla en bucle — 99 minutos, que nadie te la arruine.",
-      "year": 2009
-    },
-    {
       "lang": "es",
-      "title": "La isla mínima",
+      "title": "Que Dios nos perdone",
       "type": "movie",
-      "year": 2014,
-      "aliases": [
-        "Marshland"
-      ],
-      "why": "Two detectives hunt missing girls in the Andalusian marshes — Spanish True Detective grit, slow and suffocating.",
-      "why_es": "Dos detectives buscan niñas desaparecidas en las marismas andaluzas — crudeza a lo True Detective, lenta y asfixiante."
+      "why": "Lisa pick — two broken Madrid detectives hunt a killer during the Pope's visit. Spanish, gritty, no clean heroes.",
+      "why_es": "Elección de Lisa — dos detectives rotos de Madrid cazan a un asesino durante la visita del Papa. Española, cruda, sin héroes limpios.",
+      "year": 2016
     },
     {
       "lang": "en",
-      "title": "Hardcore Henry",
+      "title": "Strange Darling",
       "type": "movie",
-      "why": "The whole movie is first-person, like living inside an FPS — 96 minutes, zero brakes, very you.",
-      "why_es": "Toda la película en primera persona, como vivir dentro de un FPS — 96 minutos sin frenos, muy tú.",
-      "year": 2015
+      "why": "Lisa pick — a one-night stand turns into a cat-and-mouse hunt told out of order, 96 minutes. Do not read anything about it first.",
+      "why_es": "Elección de Lisa — una noche de sexo se vuelve una cacería contada fuera de orden, 96 minutos. No leas nada antes de verla.",
+      "year": 2024
     },
     {
+      "aliases": [
+        "Riot Police"
+      ],
       "lang": "es",
-      "title": "Tarde para la ira",
-      "type": "movie",
-      "year": 2016,
-      "aliases": [
-        "The Fury of a Patient Man"
-      ],
-      "why": "A quiet man waits eight years for revenge and says almost nothing — 92 Spanish minutes of pure patience snapping.",
-      "why_es": "Un hombre callado espera ocho años su venganza y casi no habla — 92 minutos españoles de paciencia rompiéndose."
+      "title": "Antidisturbios",
+      "type": "series",
+      "why": "Lisa pick — six Spanish riot cops, one eviction gone wrong, and the investigation eats them alive. Six episodes, suffocating.",
+      "why_es": "Elección de Lisa — seis antidisturbios españoles, un desalojo que sale mal y la investigación se los come vivos. Seis episodios, asfixiante.",
+      "year": 2020
     },
     {
       "lang": "en",
-      "title": "Nightcrawler",
+      "title": "Maharaja",
       "type": "movie",
-      "why": "A man films crime scenes at night and starts creating the news — Jake Gyllenhaal at his creepiest, tight 117 minutes.",
-      "why_es": "Un hombre filma crímenes de noche y empieza a crear las noticias — Gyllenhaal en su versión más perturbadora.",
-      "year": 2014
+      "why": "Lisa pick — a barber reports his dustbin stolen and the police laugh, until the story underneath starts unfolding. That ending.",
+      "why_es": "Elección de Lisa — un barbero denuncia que le robaron el bote de basura y la policía se ríe, hasta que la historia de fondo se despliega. Ese final.",
+      "year": 2024
+    },
+    {
+      "aliases": [
+        "Julia's Eyes"
+      ],
+      "lang": "es",
+      "title": "Los ojos de Julia",
+      "type": "movie",
+      "why": "Lisa pick — a woman losing her sight hunts her sister's killer while the darkness closes in. Spanish thriller, 112 tight minutes.",
+      "why_es": "Elección de Lisa — una mujer que está perdiendo la vista caza al asesino de su hermana mientras la oscuridad se cierra. Thriller español, 112 minutos apretados.",
+      "year": 2010
+    },
+    {
+      "lang": "en",
+      "title": "Archive",
+      "type": "movie",
+      "why": "Lisa pick — a scientist in a remote lab builds an AI copy of his dead wife. Sci-fi, quiet, and the last ten minutes rewire everything.",
+      "why_es": "Elección de Lisa — un científico en un laboratorio remoto construye una copia IA de su esposa muerta. Ciencia ficción silenciosa, y los últimos diez minutos cambian todo.",
+      "year": 2020
+    },
+    {
+      "aliases": [
+        "Unit 7"
+      ],
+      "lang": "es",
+      "title": "Grupo 7",
+      "type": "movie",
+      "why": "Lisa pick — a Seville anti-drug squad that cleans the streets by becoming dirtier than the dealers. 96 Spanish minutes.",
+      "why_es": "Elección de Lisa — un escuadrón antidrogas de Sevilla que limpia las calles volviéndose más sucio que los traficantes. 96 minutos españoles.",
+      "year": 2012
+    },
+    {
+      "lang": "en",
+      "title": "Boy Kills World",
+      "type": "movie",
+      "why": "Lisa pick — a deaf-mute fighter trained for revenge, inner voice like a video game, arcade violence. Very your lane.",
+      "why_es": "Elección de Lisa — un peleador sordomudo entrenado para la venganza, voz interior de videojuego, violencia arcade. Muy tu carril.",
+      "year": 2024
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-25"
 }
